@@ -1,4 +1,4 @@
-# TensorTonic-Solutions
+# ML ALGO Implementation
 
 A structured collection of Machine Learning and Data Science solutions focused on learning through implementation.
 
